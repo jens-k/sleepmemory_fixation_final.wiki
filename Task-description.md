@@ -1,6 +1,7 @@
-30 cards, no pairs
+**2 x 30 cards**, no pairs
 
-not sure yet: 2 categories - faces and activity (reduces number of different classes of images which may harmonize connectivity patterns; the particular categories may also induce more connectivity, see paper XXXX).
+**1 category**  
+_We thought of faces and activities to reduce the number of different classes of images which may harmonize connectivity patterns; the particular categories may also induce more connectivity, see paper XXXX)._
 
 Subjects come to the lab twice, once for learning with, once for learning without odor.
 
