@@ -21,3 +21,4 @@ Notizen Treffen:
 
 * Rest
  * Recency und Primacy-Effekt. Ersteund letzte Karte ausschließen?
+ * Ähnlichen Bilder und Vögel durch neue Bilder ersetzen? Würde höhere Unterscheidbarkeit bringen, aber das Bilderset wäre dann unhomogener...
