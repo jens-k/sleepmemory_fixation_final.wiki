@@ -5,7 +5,7 @@
 1. MEG-Vortrag
 
 1. Wichtige Experimentatorenhinweise
-1.1 Mausinput
+1.1. Mausinput
 Man sollte die Probanden darauf hinweisen, dass die Maus während der Fixationsphasen nicht bewegt werden sollte. Die Hand sollte ruhig neben/auf der Maus/dem Touchpad liegen (Artefakte!).
-1.2 Fixierung
+1.2. Fixierung
 Die Probanden müssen in jeder Pause daran erinnert werden, sofort (wenn auch entspannt und unverkrampft) die Kreuze / Karten zu fixieren.
