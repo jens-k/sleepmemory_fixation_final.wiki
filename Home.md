@@ -4,3 +4,20 @@
 1. Vorstudien planen
 1. MEG-Vortrag
 
+
+Notizen Treffen:
+
+* Fixieren ist momentan das größte Problem. 
+ * Man ist sich vllt nicht sicher, wod ie Karte ist und tendiert immer dazu, rumzusuchen. 
+ * Fixieren erlaubt nicht das natürliche Absuchen, das man sonst während des Lernens machen würde.
+ * Fixieren durch "Schauen Sie auf..." ersetzen?
+ * Nur das ursprüngliche Lernen verwenden?
+ * 'Umentscheiden ok'?
+ * Wie wichtig ist uns das Fixieren. Wie viele Artefakte macht es tatsächlich (auch Markus fragen).
+
+* Handbewegungen 
+ * Beim Lernen lassen wir die Subjects die Hand neben die Maus legen.
+ * Beim (immediate) Recall allerdings tendieren sie dazu, Mausbewegungen zu machen.
+
+* Rest
+ * Recency und Primacy-Effekt. Ersteund letzte Karte ausschließen?
