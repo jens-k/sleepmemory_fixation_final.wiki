@@ -22,3 +22,4 @@ Notizen Treffen:
 * Rest
  * Recency und Primacy-Effekt. Ersteund letzte Karte ausschließen?
  * Ähnlichen Bilder und Vögel durch neue Bilder ersetzen? Würde höhere Unterscheidbarkeit bringen, aber das Bilderset wäre dann unhomogener...
+ * Sollte der Control Task exakt so sein wie der spätere Task? Sollte also die obere große Karte auch dunkler werden oder sollte die Aufmerksamkeit lediglich auf den unteren liegen.
