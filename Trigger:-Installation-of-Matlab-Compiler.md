@@ -14,5 +14,5 @@ Due to a bug specific steps have to be executed:
 1. Install the Microsoft Visual C++ 2010 Redistributable
    1. [[x64|http://www.microsoft.com/en-us/download/details.aspx?id=14632]]
    1. [[x86|http://www.microsoft.com/en-us/download/details.aspx?id=5555]]
-1. Go back to MATLAB and use "mex setup" and select the compiler
+1. Go back to MATLAB and use "mex-setup" and select the compiler
 
