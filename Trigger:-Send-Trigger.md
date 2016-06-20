@@ -12,4 +12,4 @@ In MATLAB you can now use the library:
 
     loadlibrary('trigger/inpout32', 'trigger/inpout32.h') % loads the library (to be done once)
     calllib('inpout32', 'Out32', 888, 255) % sends the trigger-code 255 using port 888
-    unloadlibrary('input32') % unloads the library
+    unloadlibrary('inpout32') % unloads the library
